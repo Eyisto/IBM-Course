@@ -1,0 +1,8 @@
+pandas
+matplotlib
+numpy
+scikit-learn>=1.10
+dash>=3
+plotly
+folium
+nbformat
